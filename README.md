@@ -10,11 +10,11 @@ The firmware is distributed as a compiled binary. You can flash it directly from
 
 <div align="center">
   <br>
-  <a href="https://quadever-launcher.onrender.com/flasher?app=1784378076035" target="_blank">
+  <a href="https://quadever-launcher.vercel.app/flasher?app=1784378076035" target="_blank">
     <img src="https://img.shields.io/badge/FLASH_FIRMWARE-Direct_Web_Flasher-cyan?style=for-the-badge&logo=espressif&logoColor=white&color=00f0ff" alt="Direct Web Flasher" height="50">
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://quadever-launcher.onrender.com/apps/download/1784378076035" target="_blank">
+  <a href="https://quadever-launcher.vercel.app/apps/download/1784378076035" target="_blank">
     <img src="https://img.shields.io/badge/DOWNLOAD_BIN-Offline_Binary-purple?style=for-the-badge&logo=arduino&logoColor=white&color=780fdf" alt="Download Binary" height="50">
   </a>
   <br><br>
