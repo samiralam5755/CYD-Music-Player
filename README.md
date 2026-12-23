@@ -1,6 +1,7 @@
 # 🎵 CYD Music Player
 
-A premium, offline audio player designed for the **ESP32 CYD (Cheap Yellow Display) and PCM5102A I2S DAC. Built with a gorgeous retro-futuristic **Synthwave visual style**, real-time spectrum visualizer, fluid slider scrubbing, and a thread-safe multi-core audio engine.
+A premium, offline audio player designed for the **ESP32 CYD (Cheap Yellow Display) and PCM5102A I2S DAC. Built with a gorgeous retro-futuristic **Synthwave visual style**, real-time spectrum visualizer, fluid slider scrubbing, and a thread-safe multi-core audio engine.Upadte--> 🎶❤ Bluetooth A2DP audio output Connect With Your Earbuds with speaker picker & auto-reconnect❤🎶
+🔊now you can use Internal Dac OF CYD For Sound Just Change Audio output From Settings🔊 
 
 ---
 
@@ -58,6 +59,15 @@ To output high-fidelity analog audio, you must connect a **PCM5102A I2S DAC** bo
 2. Create a folder named `/music` at the root of the card.
 3. Put your `.mp3` and `.wav` tracks directly inside `/music/`.
 4. *Optional:* Arrange tracks into subdirectories like `/music/Artist/Album/Song.mp3` for automatic library categorization.
+5. Support Upto 1000+ Songs In Music Folder
+
+---
+
+##🎶❤ Bluetooth A2DP audio output Connect With Your Earbuds with speaker picker & auto-reconnect❤🎶
+*now Connect Your BT earbuds Airpods speaker etc And start listen
+
+##🔊Support CYD Internal DAC For Sound 
+**now you can use Internal Dac OF CYD For Sound Just Change Audio output From Settings 
 
 ## 💖 Support My Work
 
